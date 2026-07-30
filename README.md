@@ -32,13 +32,6 @@ Leveraging technology to create efficient digital solutions.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tmux/tmux-original.svg" height="30" alt="tmux" />
 </div>
 
-### 🏆 Key Projects
-
-| Project | Tech Stack | Description |
-| :--- | :--- | :--- |
-| [**Homelab**](https://github.com/ariel99gf/homelab/tree/develop) | Terraform, Ansible, Packer, Vagrant | Infrastructure as Code (IaC) environment for automated provisioning and configuration management. |
-| [**Dotfiles**](https://github.com/ariel99gf/dotfiles) | Bash, Linux | Custom configuration scripts to automate workstation setup and productivity tools. |
-
 ### 📚 Learning & Growing
 
 * ☁️ **[AWS Certified Solutions Architect - Associate](https://cursos.alura.com.br/user/ariel99gf/degree-aws-certified-solutions-architect-associate-56395/certificate)** (In Progress)
