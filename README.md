@@ -1,52 +1,45 @@
 ### 👋 Hi! I'm Ariel, nice to meet you
 
-> I am a Sysadmin and former Java/Kotlin Backend Developer transitioning to DevOps, passionate about technology and digital solutions.
+> **Site Reliability Engineer (SRE)** with 7 years of IT experience bridging **Backend Development (Java/Kotlin/Go)** and **Cloud Infrastructure (AWS/Linux/Kubernetes)** — focused on reliability, observability, and toil reduction.
 
 ### 🚀 Mission
 
-Leveraging technology to create efficient digital solutions.
+Building resilient, automated cloud-native platforms and eliminating operational toil through Infrastructure as Code and software engineering.
 
 ### 🛠️ Tech Stack
 
-**Cloud & DevOps**
-<div style="display: inline_block">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="30" alt="aws" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="30" alt="docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" height="30" alt="terraform" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" height="30" alt="ansible" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="30" alt="githubactions" />
-</div>
+**Cloud, IaC & GitOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,terraform,ansible,kubernetes,docker,githubactions" height="32" alt="Cloud and DevOps" />
+  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" height="32" alt="ArgoCD" />
+</p>
 
-**Languages**
-<div style="display: inline_block">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="30" alt="java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" height="30" alt="kotlin" />
-</div>
+**DevSecOps & Policy-as-Code**
+<p>
+  <img src="https://img.shields.io/badge/Checkov-4A90E2?style=for-the-badge&logo=checkov&logoColor=white" height="30" alt="Checkov" />
+  <img src="https://img.shields.io/badge/OPA_Policy-5C9FD8?style=for-the-badge&logo=openpolicyagent&logoColor=white" height="30" alt="Open Policy Agent" />
+</p>
 
-**OS & Tools**
-<div style="display: inline_block">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redhat/redhat-original.svg" height="30" alt="redhat" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="30" alt="git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" height="30" alt="neovim" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tmux/tmux-original.svg" height="30" alt="tmux" />
-</div>
+**Observability & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,postgres,sqlite" height="32" alt="Observability and Databases" />
+</p>
 
-### 📚 Learning & Growing
+**Languages, OS & Terminal**
+<p>
+  <img src="https://skillicons.dev/icons?i=go,java,kotlin,bash,linux,redhat,git,neovim" height="32" alt="Languages and OS" />
+</p>
 
-* ☁️ **[AWS Certified Solutions Architect - Associate](https://cursos.alura.com.br/user/ariel99gf/degree-aws-certified-solutions-architect-associate-56395/certificate)** (In Progress)
-* ♾️ **[Getting Started with DevOps](https://cursos.alura.com.br/user/ariel99gf/degree-primeiros-passos-devops-715314/certificate)**
-* ☕ **[Practice It: Java](https://www.linkedin.com/learning/certificates/879181d41d0c66b1a180c6a13f3396249c57f4b0887b65622a91f27ffb20c71d)**
+### 🏗️ Featured Architecture (Homelab)
 
-<details>
-<summary><strong>👇 Click to see other completed courses & certifications</strong></summary>
-  
-* 🗄️ **[Database Administration](https://lms.ev.org.br/mpls/Web/Lms/Student/PrintCertificateDownload.ashx?uid=11122058&p=WSl%252fPVuD33ObPMY8nTO4vUw1cpK%252f40QQ)**
-* 🗃️ **[Data Modeling](https://lms.ev.org.br/mpls/Web/Lms/Student/PrintCertificateDownload.ashx?uid=11122058&p=WSl%252fPVuD33MVpmuQAd4RfdsjB6SqfImR)**
-* 🤖 **[AI and the new context of Digital Culture](https://lms.ev.org.br/mpls/Web/Lms/Student/PrintCertificateDownload.ashx?uid=11122058&p=WSl%252fPVuD33MDyum0oAUTj6zoPkkBPzc3)**
-* 🎓 **[Other Alura Courses](https://cursos.alura.com.br/user/ariel99gf/fullCertificate/6ca0538679077d3d9c96201f3e568fdf)**
+* ☁️ **Hybrid Internal Developer Platform (IDP):** Multi-environment infrastructure provisioned with **Terraform** and **Ansible**, running **Kubernetes (K3s)** with **ArgoCD** (GitOps), **Checkov/OPA** policy validation, and **Prometheus/Loki/Grafana/OpenTelemetry** observability.
 
-</details>
+### 📚 Education & Certifications
+
+* 🎓 **Postgraduate Specialization in DevOps & Cloud Platform Engineering with AI** — PUC Minas *(In Progress)*
+* ☁️ **AWS Certified Solutions Architect – Associate (SAA-C03)** *(In Progress)*
+* 🐧 **[Linux Foundation: LFS162 – DevOps and Site Reliability Engineering](https://www.linuxfoundation.org/)**
+* ☸️ **[Linux Foundation: LFS158 – Introduction to Kubernetes](https://www.linuxfoundation.org/)**
 
 ### 📈 Statistics & Roadmap
 
@@ -54,9 +47,9 @@ Leveraging technology to create efficient digital solutions.
   <tr>
     <td width="50%" align="center" valign="top">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ariel99gf&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=false&layout=compact">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ariel99gf&show_icons=true&theme=graywhite&include_all_commits=true&count_private=true&hide_border=false&layout=compact">
-        <img src="https://github-readme-stats.vercel.app/api?username=ariel99gf&show_icons=true&theme=graywhite&include_all_commits=true&count_private=true&hide_border=false&layout=compact" width="100%" alt="Ariel's GitHub Stats" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ariel-extending851&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=false&layout=compact">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ariel-extending851&show_icons=true&theme=graywhite&include_all_commits=true&count_private=true&hide_border=false&layout=compact">
+        <img src="https://github-readme-stats.vercel.app/api?username=ariel-extending851&show_icons=true&theme=graywhite&include_all_commits=true&count_private=true&hide_border=false&layout=compact" width="100%" alt="Ariel's GitHub Stats" />
       </picture>
     </td>
     <td width="50%" align="center" valign="top">
