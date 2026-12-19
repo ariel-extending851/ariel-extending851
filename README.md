@@ -10,22 +10,24 @@ Building resilient, automated cloud-native platforms and eliminating operational
 
 **Cloud, IaC & GitOps**
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=aws,terraform,ansible,kubernetes,docker,githubactions,argocd" height="32" alt="Cloud, IaC and GitOps" />
+  <img src="https://skillicons.dev/icons?i=aws,terraform,ansible,kubernetes,docker,githubactions" height="32" alt="Cloud and DevOps" />
+  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" height="32" alt="ArgoCD" />
 </p>
 
 **SRE & Observability**
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=prometheus,grafana,opentelemetry,datadog,zabbix" height="32" alt="Prometheus, Grafana, OpenTelemetry, Datadog and Zabbix" />
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana" height="32" alt="Prometheus and Grafana" />
 </p>
+<sub>OpenTelemetry · Datadog · Zabbix</sub>
 
 **Databases**
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,sqlite" height="32" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite" height="32" alt="Databases" />
 </p>
 
 **Languages, OS & Terminal**
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=go,java,kotlin,bash,linux,redhat,git,neovim" height="32" alt="Languages and OS" />
+  <img src="https://skillicons.dev/icons?i=go,java,kotlin,bash,linux,redhat,git,neovim" height="32" alt="Languages and OS" />
 </p>
 
 ### 🏗️ Featured Architecture (Homelab)
