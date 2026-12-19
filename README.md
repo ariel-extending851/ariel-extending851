@@ -15,9 +15,10 @@ Building resilient, automated cloud-native platforms and eliminating operational
 
 **SRE & Observability**
 <p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,datadog" height="32" alt="Prometheus, Grafana and Datadog" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-18181B?style=flat-square&logo=opentelemetry&logoColor=white" height="24" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/Zabbix-18181B?style=flat-square&logo=zabbix&logoColor=D40000" height="24" alt="Zabbix" />
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana" height="32" alt="Prometheus and Grafana" />
+  <img src=".github/assets/otel.svg" width="32" height="32" alt="OpenTelemetry" />
+  <img src=".github/assets/datadog.svg" width="32" height="32" alt="Datadog" />
+  <img src=".github/assets/zabbix.svg" width="32" height="32" alt="Zabbix" />
 </p>
 
 **Databases**
