@@ -21,7 +21,6 @@ Building resilient, automated cloud-native platforms and eliminating operational
   <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" height="32" alt="Datadog" />
   <img src="https://img.shields.io/badge/Zabbix-D32F2F?style=for-the-badge&logo=zabbix&logoColor=white" height="32" alt="Zabbix" />
 </p>
-<sub>OpenTelemetry · Datadog · Zabbix</sub>
 
 **Databases**
 <p>
