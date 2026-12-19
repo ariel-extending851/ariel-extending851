@@ -14,15 +14,17 @@ Building resilient, automated cloud-native platforms and eliminating operational
   <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" height="32" alt="ArgoCD" />
 </p>
 
-**DevSecOps & Policy-as-Code**
+**SRE & Observability**
 <p>
-  <img src="https://img.shields.io/badge/Checkov-4A90E2?style=for-the-badge&logo=checkov&logoColor=white" height="30" alt="Checkov" />
-  <img src="https://img.shields.io/badge/OPA_Policy-5C9FD8?style=for-the-badge&logo=openpolicyagent&logoColor=white" height="30" alt="Open Policy Agent" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" height="32" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" height="32" alt="Datadog" />
+  <img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white" height="32" alt="Zabbix" />
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana" height="32" alt="Prometheus and Grafana" />
 </p>
 
-**Observability & Databases**
+**Databases**
 <p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,postgres,sqlite" height="32" alt="Observability and Databases" />
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite" height="32" alt="Databases" />
 </p>
 
 **Languages, OS & Terminal**
