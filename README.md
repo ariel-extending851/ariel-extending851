@@ -29,7 +29,7 @@ Building resilient, automated cloud-native platforms and eliminating operational
 
 **Languages, OS & Terminal**
 <p>
-  <img src="https://skillicons.dev/icons?i=go,java,kotlin,bash,linux,redhat,git,neovim" height="32" alt="Languages and OS" />
+  <img src="https://skillicons.dev/icons?i=go,py,bash,java,kotlin,linux,redhat,git,neovim" height="32" alt="Languages and OS" />
 </p>
 
 ### 🏗️ Featured Architecture (Homelab)
